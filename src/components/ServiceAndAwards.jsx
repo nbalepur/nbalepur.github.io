@@ -35,11 +35,7 @@ function ServiceAndAwards({ title }) {
         <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-4">Fellowships and Grants</h3>
         <div className="divide-y divide-gray-200 dark:divide-gray-700">
           <Entry
-            title={
-              <a href="https://www.nsfgrfp.org/" target="_blank" rel="noopener noreferrer" className={linkClass}>
-                NSF Graduate Research Fellowship
-              </a>
-            }
+            title="NSF Graduate Research Fellowship"
             dates="Apr 2023 – Apr 2028"
           >
             <p className="mt-0.5 text-gray-500 dark:text-gray-400">
@@ -48,11 +44,16 @@ function ServiceAndAwards({ title }) {
           </Entry>
 
           <Entry
-            title={
-              <a href="https://cohere.com/blog/granting-access" target="_blank" rel="noopener noreferrer" className={linkClass}>
-                Cohere for AI Research Grant (2x)
-              </a>
-            }
+            title="Maryland Language Science Center Research Mini-Grant"
+            dates="Sept 2026"
+          >
+            <p className="mt-0.5 text-gray-500 dark:text-gray-400">
+              Funded proposal on how linguistic strategies inform user outcomes with coding agents—$2,000
+            </p>
+          </Entry>
+
+          <Entry
+            title="Cohere for AI Research Grant (2x)"
             dates="Apr 2024"
           >
             <p className="mt-0.5 text-gray-500 dark:text-gray-400">
@@ -61,11 +62,7 @@ function ServiceAndAwards({ title }) {
           </Entry>
 
           <Entry
-            title={
-              <a href="https://gradschool.umd.edu/funding/student-fellowships-awards/university-deans-and-merit-program" target="_blank" rel="noopener noreferrer" className={linkClass}>
-                Dean&apos;s Fellowship
-              </a>
-            }
+            title="Dean's Fellowship"
             dates="Apr 2023 – Apr 2025"
           >
             <p className="mt-0.5 text-gray-500 dark:text-gray-400">

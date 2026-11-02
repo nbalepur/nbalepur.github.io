@@ -59,6 +59,10 @@ function Experience({ title }) {
       <div>
         <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-4">Industry Research</h3>
         <div className="divide-y divide-gray-200 dark:divide-gray-700">
+          <Entry title="Allen Institute for AI (Ai2)" dates="Sept 2026 – Present">
+            <p className="mt-0.5">Research Scientist Intern: Asta (Self-Evolving Collaborative Agents)</p>
+          </Entry>
+
           <Entry title="Microsoft Research (MSR)" dates="May 2026 – Aug 2026">
             <p className="mt-0.5">Research Intern: AI Interaction and Learning</p>
             <p className="mt-1 pl-3 border-l-2 border-gray-300 dark:border-gray-600 text-gray-500 dark:text-gray-400 italic">
