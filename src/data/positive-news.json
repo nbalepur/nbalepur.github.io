@@ -1,6 +1,14 @@
 {
   "highlights": [
     {
+      "date": "2026-12-18",
+      "text": "After a streak of bad luck, my MSR paper on coding agent evaluations was accepted to ICLR and our system demo on VibeJam was accepted to EACL!",
+      "paperLinks": {
+        "MSR paper": "Code Understanding is a Bottleneck for Coding Agents",
+        "VibeJam": "VibeJam: An Open Platform for User Studies on Agentic Vibe Coding"
+      }
+    },
+    {
       "date": "2026-10-09",
       "text": "Awarded a Maryland Language Science Center grant ($2,000) to extend our study on human understanding with coding agents! 💸💸💸",
       "paperLinks": {

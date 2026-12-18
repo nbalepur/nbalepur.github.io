@@ -1,6 +1,36 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import { useFilter } from '../contexts/FilterContext';
+import papersJsonl from '../data/papers.jsonl?raw';
+import { parsePapersJsonl, shortPaperLabel } from '../utils/papers';
+
+const papersByLabel = new Map(
+  parsePapersJsonl(papersJsonl).map((paper) => [shortPaperLabel(paper.title), paper])
+);
+
+function PublicationSummary({ parts }) {
+  return parts.map((part) => {
+    if (typeof part === 'string') return part;
+    const [label, text = label] = part;
+    const paper = papersByLabel.get(label);
+    const links = paper?.links;
+    const href = links?.pdf || links?.url || links?.poster;
+    if (!href) return text;
+    return (
+      <a
+        key={label}
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+        title={paper.title}
+        aria-label={`${text}: ${paper.title}`}
+        className="text-maroon-600 dark:text-maroon-400 hover:underline"
+      >
+        {text}
+      </a>
+    );
+  });
+}
 
 function AwesomeStudentMentees({ title }) {
   const { filterByAuthor } = useFilter();
@@ -15,54 +45,62 @@ function AwesomeStudentMentees({ title }) {
       name: 'Michael Xie',
       displayName: 'Michael Xie',
       degree: ['M.S. UMD', 'Ph.D. JHU'],
-      period: '2025-Present',
+      period: '2025–2026',
       research: 'Personalized LLMs for Education, LLM Evaluation',
-      publications: 'One paper at ACL 2026',
+      publications: [['BenchMarker', 'One paper'], ' at ACL 2026; one paper in preparation'],
       link: 'https://www.linkedin.com/in/michael-xie-29139b220/'
     },
     {
       name: 'Jane Oh',
       displayName: 'Jane Oh',
       degree: 'B.S. UMD',
-      period: '2025-Present',
-      research: 'LLM Evaluation',
-      publications: 'One paper at ACL 2026',
+      period: '2025–Present',
+      research: 'LLM Evaluation, Human-AI Collaboration',
+      publications: [['BenchMarker', 'One paper'], ' at ACL 2026; ', ['BenchMarkerUI', 'one demo paper'], ' at HCOMP 2026; one paper in preparation'],
       link: 'https://www.linkedin.com/in/jane-hj-oh/'
     },
     {
       name: 'Bhavya Rajasekaran',
       displayName: 'Bhavya Rajasekaran',
-      degree: 'B.S. UMD',
+      degree: ['B.S. UMD', 'SWE @ Marriott International'],
       period: '2025',
       research: 'LLM Evaluation',
-      publications: 'One paper at ACL 2026',
+      publications: [['BenchMarker', 'One paper'], ' at ACL 2026'],
       link: 'https://www.linkedin.com/in/bhavya-rajasekaran-475bbb202/'
     },
     {
       name: 'Atrey Desai',
       displayName: 'Atrey Desai',
       degree: 'B.S. UMD',
-      period: '2024-Present',
+      period: '2024–Present',
       research: 'LLM Evaluation',
-      publications: 'One paper at MASC-SLL 2025 Workshop, Two papers at ACL 2026',
+      publications: [
+        ['Language Models Generate Multiple-Choice Questions with Artifacts', 'One paper'],
+        ' at MASC-SLL 2025; ', ['BenchMarker', 'two'], ' ',
+        ['Test-Time Reasoners Are Strategic Multiple-Choice Test-Takers', 'papers'],
+        ' at ACL 2026; ', ['Harder Benchmarks Are Not Always Better', 'one paper'], ' under review',
+      ],
       link: 'https://atreydesai.com/'
     },
     {
       name: 'Matthew Shu',
       displayName: 'Matthew Shu',
       degree: ['B.S. Yale', 'M.S. Yale', 'ML @ Brain Co.'],
-      period: '2023-2025',
+      period: '2023–2025',
       research: 'LLMs for Education, Alignment',
-      publications: 'Two papers at EMNLP 2024 (long, main); one paper at EMNLP 2025 (long, main)',
+      publications: [
+        ['SMART Mnemonics', 'Two'], ' ', ['KARL', 'papers'], ' at EMNLP 2024; ',
+        ['A Good Plan is Hard to Find', 'one paper'], ' at EMNLP 2025',
+      ],
       link: 'https://www.linkedin.com/in/mattshu/'
     },
     {
       name: 'Jerry He',
       displayName: 'Jerry He',
       degree: ['HS Student', 'B.S. Georgia Tech'],
-      period: '2024-2025',
+      period: '2024–2025',
       research: 'LLMs for Education',
-      publications: 'Submitted Project on LLMs+Education for Marriott\'s Ridge High School Gifted and Talented Research Program',
+      project: 'Submitted an LLMs and education project to Marriotts Ridge High School’s Gifted and Talented Research Program',
       link: 'https://www.linkedin.com/in/jerryjhe/'
     }
   ];
@@ -111,9 +149,9 @@ function AwesomeStudentMentees({ title }) {
                 <span className="font-semibold text-gray-700 dark:text-gray-300">Research:</span> {student.research}
               </p>
               <p className="mt-0.5 text-gray-500 dark:text-gray-400">
-                {student.name === 'Jerry He' ? (
+                {student.project ? (
                   <>
-                    <span className="font-semibold text-gray-700 dark:text-gray-300">Publications:</span> {student.publications}
+                    <span className="font-semibold text-gray-700 dark:text-gray-300">Project:</span> {student.project}
                   </>
                 ) : (
                   <>
@@ -124,7 +162,7 @@ function AwesomeStudentMentees({ title }) {
                     >
                       Publications:
                     </a>{' '}
-                    {student.publications}
+                    <PublicationSummary parts={student.publications} />
                   </>
                 )}
               </p>

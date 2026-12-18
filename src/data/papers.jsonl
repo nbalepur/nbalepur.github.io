@@ -5,17 +5,17 @@
     "Kiran Tomlinson",
     "Tobias Schnabel"
   ],
-  "venue": "Under Review",
-  "year": 2026,
+  "venue": "ICLR",
+  "year": 2027,
   "links": {
     "pdf": "https://arxiv.org/abs/2610.10610",
     "code": "",
     "video": "",
     "poster": ""
   },
-  "description": "We introduce Cabra, a controlled framework showing coding agents struggle with understanding code to edit beyond making edits",
+  "description": "We introduce CABRA, a controlled evaluation framework that shows coding agents can make edits without reliably understanding the code they change",
   "type": [
-    "Preprint"
+    "Conference"
   ],
   "rqs": [
     "Evaluation"
@@ -35,6 +35,60 @@
 }
 
 {
+  "title": "VibeJam: An Open Platform for User Studies on Agentic Vibe Coding",
+  "authors": [
+    "Nishant Balepur",
+    "Connor Baumler",
+    "Valerie Chen",
+    "Eunsol Choi",
+    "Rachel Rudinger",
+    "Jordan Boyd-Graber"
+  ],
+  "venue": "EACL (Demo)",
+  "year": 2027,
+  "links": {
+    "pdf": "https://arxiv.org/abs/2608.29889",
+    "code": "https://github.com/nbalepur/vibe-jam",
+    "demo": "ui-demos/vibejam.mp4"
+  },
+  "description": "We build an open platform for running user studies on agentic vibe coding",
+  "type": [
+    "Conference"
+  ],
+  "rqs": [
+    "Human-AI Collaboration"
+  ],
+  "domain": [
+    "Question Answering",
+    "Agents / RAG"
+  ],
+  "contributions": [
+    "User Study"
+  ],
+  "style": [
+    "Analysis Paper"
+  ],
+  "selected": true
+}
+
+{
+  "title": "Harder Benchmarks Are Not Always Better: Evaluating LLM Distractors for Multiple-Choice Benchmarks",
+  "authors": ["Atrey Desai†", "Nishant Balepur", "Rachel Rudinger"],
+  "venue": "Under Review",
+  "year": 2026,
+  "links": {
+    "pdf": "https://atreydesai.com/papers/mcqa_generation.pdf"
+  },
+  "description": "We show that LLM-generated distractors can make multiple-choice benchmarks harder without making them better at distinguishing model capabilities",
+  "type": ["Preprint"],
+  "rqs": ["Evaluation"],
+  "domain": ["Question Answering", "Education"],
+  "contributions": ["Evaluation"],
+  "style": ["Analysis Paper"],
+  "selected": true
+}
+
+{
   "title": "(Im)Paired Programming: Coding Agents Improve Productivity but Harm Understanding",
   "authors": [
     "Nishant Balepur",
@@ -43,7 +97,7 @@
   "venue": "Under Review",
   "year": 2026,
   "links": {
-    "pdf": "https://drive.google.com/file/d/1cQZTwYHdyXSPY3iHQXycVi7p8PweSLle/view?usp=sharing",
+    "pdf": "https://arxiv.org/abs/2607.26375",
     "code": "https://github.com/nbalepur/impaired-programming",
     "video": "",
     "poster": ""
@@ -148,44 +202,6 @@
 }
 
 {
-  "title": "VibeJam: A User Study Platform for Web Development with Agents",
-  "authors": [
-    "Nishant Balepur",
-    "Connor Baumler",
-    "Valerie Chen",
-    "Eunsol Choi",
-    "Rachel Rudinger",
-    "Jordan Boyd-Graber"
-  ],
-  "venue": "Under Review",
-  "year": 2026,
-  "links": {
-    "pdf": "https://arxiv.org/abs/2608.29889",
-    "code": "https://github.com/nbalepur/vibe-jam",
-    "video": "",
-    "poster": "",
-    "demo": "ui-demos/vibejam.mp4"
-  },
-  "description": "We build the first open platform for running user studies on vibe coding",
-  "type": [
-    "Preprint"
-  ],
-  "rqs": [
-    "Human-AI Collaboration"
-  ],
-  "domain": [
-    "Question Answering",
-    "Agents / RAG"
-  ],
-  "contributions": [
-    "User Study"
-  ],
-  "style": [
-    "Analysis Paper"
-  ]
-}
-
-{
   "title": "Language Models Don't Know What You Want: Evaluating Personalization in Deep Research Needs Real Users",
   "authors": [
     "Nishant Balepur",
@@ -241,7 +257,7 @@
     "Nishant Balepur",
     "Bhavya Rajasekaran†",
     "Jane Oh†",
-    "Michael Xie",
+    "Michael Xie†",
     "Atrey Desai†",
     "Vipul Gupta",
     "Steven Moore",
@@ -416,6 +432,22 @@
   "style": [
     "Analysis Paper"
   ]
+}
+
+{
+  "title": "BenchMarkerUI: An Interactive System for Auditing and Repairing Multiple-Choice Benchmarks",
+  "authors": ["Jane Oh†", "Nishant Balepur", "Jordan Boyd-Graber"],
+  "venue": "HCOMP (Demo)",
+  "year": 2026,
+  "links": {
+    "pdf": "https://hcomp.acm.org/2026/pdf/CI_2026_and_HCOMP_2026_camera_ready_XXX237.pdf"
+  },
+  "description": "We build an interactive tool for reviewing and repairing flaws in multiple-choice questions with human oversight",
+  "type": ["Workshop"],
+  "rqs": ["Evaluation", "Human-AI Collaboration"],
+  "domain": ["Question Answering", "Education"],
+  "contributions": ["Evaluation"],
+  "style": ["Improvement Paper"]
 }
 
 {
@@ -814,6 +846,21 @@
 }
 
 {
+  "title": "Language Models Generate Multiple-Choice Questions with Artifacts",
+  "authors": ["Atrey Desai†", "Nishant Balepur", "Rachel Rudinger"],
+  "venue": "MASC-SLL",
+  "year": 2025,
+  "links": {
+    "poster": "https://api.drum.lib.umd.edu/server/api/core/bitstreams/664a8157-6682-45eb-84a5-3fd4aa711fa3/content"
+  },
+  "type": ["Workshop"],
+  "rqs": ["Evaluation"],
+  "domain": ["Question Answering"],
+  "contributions": ["Evaluation"],
+  "style": ["Analysis Paper"]
+}
+
+{
   "title": "Artifacts or Abduction: How Do LLMs Answer Multiple-Choice Questions Without the Question?",
   "authors": [
     "Nishant Balepur",
@@ -823,7 +870,7 @@
   "venue": "ACL",
   "year": 2024,
   "links": {
-    "pdf": "https://aclanthology.org/2024.acl-long.555.pdf",
+    "pdf": "https://arxiv.org/abs/2402.12483",
     "code": "https://github.com/nbalepur/mcqa-artifacts",
     "video": "",
     "poster": "poster/Artifacts or Abduction Poster.pdf"
@@ -858,7 +905,7 @@
   "venue": "ACL Findings",
   "year": 2024,
   "links": {
-    "pdf": "https://aclanthology.org/2024.findings-acl.604.pdf",
+    "pdf": "https://arxiv.org/abs/2311.07532",
     "code": "https://github.com/nbalepur/PoE",
     "video": "https://www.youtube.com/watch?v=D95vBh4vG1Y",
     "poster": "poster/PoE Poster.pdf"
@@ -890,7 +937,7 @@
   "venue": "KnowLM @ ACL",
   "year": 2024,
   "links": {
-    "pdf": "https://aclanthology.org/2024.knowllm-1.2.pdf",
+    "pdf": "https://arxiv.org/abs/2407.01992",
     "code": "https://github.com/nbalepur/mcqa-artifacts",
     "video": "",
     "poster": "poster/Cheating Poster.pdf"
