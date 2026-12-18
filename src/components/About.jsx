@@ -272,7 +272,7 @@ function SocialLinks() {
         </svg>
       </a>
       <a
-        href="/assets/pdf/Nishant_Balepur_CV.pdf"
+        href="/assets/pdf/cv.pdf"
         target="_blank"
         rel="noopener noreferrer"
         className="inline-flex items-center justify-center h-5 text-sm font-semibold leading-none text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200 transition-colors"

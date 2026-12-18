@@ -128,7 +128,7 @@ function Sidebar() {
       </a>
       
       <a 
-        href="/assets/pdf/Nishant_Balepur_CV.pdf"
+        href="/assets/pdf/cv.pdf"
         target="_blank"
         rel="noopener noreferrer"
         className="w-12 h-12 rounded-full bg-white dark:bg-gray-700 border border-gray-300 dark:border-gray-600 flex items-center justify-center hover:bg-gray-50 dark:hover:bg-gray-600 transition-colors"
@@ -210,7 +210,7 @@ function Sidebar() {
             </a>
             
             <a 
-              href="/assets/pdf/Nishant_Balepur_CV.pdf"
+              href="/assets/pdf/cv.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-3 px-3 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors"
