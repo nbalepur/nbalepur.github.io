@@ -68,7 +68,7 @@
   "style": [
     "Analysis Paper"
   ],
-  "selected": true
+  "selected": false
 }
 
 {
@@ -85,7 +85,7 @@
   "domain": ["Question Answering", "Education"],
   "contributions": ["Evaluation"],
   "style": ["Analysis Paper"],
-  "selected": true
+  "selected": false
 }
 
 {
@@ -160,7 +160,7 @@
     "Improvement Paper",
     "Analysis Paper"
   ],
-  "selected": true
+  "selected": false
 }
 
 {
@@ -290,7 +290,8 @@
   "style": [
     "Complaining Paper",
     "Analysis Paper"
-  ]
+  ],
+  "selected": true
 }
 
 {
@@ -595,7 +596,7 @@
   "style": [
     "Improvement Paper"
   ],
-  "selected": true
+  "selected": false
 }
 
 {
@@ -748,7 +749,8 @@
   ],
   "style": [
     "Improvement Paper"
-  ]
+  ],
+  "selected": true
 }
 
 {
